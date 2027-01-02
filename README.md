@@ -1,67 +1,38 @@
-<p align="center">
-  <img src="banner.png" width="100%" alt="Atman banner" />
-</p>
+# Atman Bharadwaj
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?lines=I'm+already+ON-IT;Perception+Engineer+@+OmniGuard;FastAPI+%2B+MediaPipe+%2B+YOLO+%2B+Vibes;Building+in+public,+one+hackathon+at+a+time&font=Fira%20Code&center=true&width=600&height=45&color=F75C7E&vCenter=true&size=22">
-</p>
+Student developer focused in Deep Learning, Automation and backend engineering. I learn by building real projects, independently and in hackathon teams.
+I like to specialize and focus over one niche rather than hopping stands.
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=atman-onit&label=Profile%20Views&color=blueviolet&style=flat" alt="profile views" />
-  <img src="https://img.shields.io/github/followers/atman-onit?label=Followers&style=social" alt="followers" />
-</p>
+## Projects
 
-<p align="center">
-  <a href="#"><img src="https://img.shields.io/badge/Focus-AI%2FML-blueviolet?style=for-the-badge"/></a>
-  <a href="#"><img src="https://img.shields.io/badge/Domain-Computer%20Vision-orange?style=for-the-badge"/></a>
-  <a href="#"><img src="https://img.shields.io/badge/Ships-Hackathon%20Projects-ff69b4?style=for-the-badge"/></a>
-</p>
+### [TrustChain](https://github.com/atman-onit/TrustChain): Healthcare asset tracking
+A permissioned-ledger prototype for tracing vaccines and medical assets, and the successor to VitalChain.
 
----
+- Event-sourced design with an append-only, hash-chained history that makes tampering detectable
+- HMAC signatures to identify which organisation recorded each event, with role-based permissions
 
-### 🚀 About Me
+**Skills:** Backend architecture, event sourcing, API design, SHA-256, HMAC
 
-- 🎓 Student, self-directed builder in **Software Development & AI/ML**
-- 🧠 I learn by shipping — real projects over tutorials
-- 🛡️ Currently building **OmniGuard**, an agentic campus safety intelligence platform (perception → agent reasoning → human-in-the-loop decisions)
-- 📐 Built **Ratioed**, a facial proportion analyzer using MediaPipe's 468-point mesh
-- 🏆 Regular hackathon competitor — perception engineer, backend dev, whatever the team needs
-- 📡 Roadmap in progress: NumPy → Pandas → SQL → scikit-learn → PyTorch → LangChain/RAG → Docker
+### [OmniGuard](https://github.com/atman-onit/OmniGuard): Campus safety intelligence platform
+**Role:** Perception Engineer, 5-person team, GGSIPU hackathon
 
----
+- Real-time detection pipeline covering people, pose, and fire and smoke
+- Perception output feeds an agentic reasoning layer, with a human making the final decision
 
-### 🧰 Tech Stack
+**Skills:** Python, OpenCV, Ultralytics YOLO26, ByteTrack, FastAPI
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,fastapi,react,vite,sqlite,opencv,pytorch,docker,git,github&theme=dark" />
-</p>
+### [Jota](https://github.com/atman-onit/Jota): Discord bot (in development)
+A modular bot for server utilities and moderation, with AI project-management and coding assistance planned.
+Currently expanding possibilities to work as a Scrum master for Agile sprints.
 
-**Core:** Python · FastAPI · SQLAlchemy/SQLite · React/Vite  
-**Computer Vision:** OpenCV · MediaPipe · Ultralytics YOLO26 · ByteTrack  
-**Emerging:** PyTorch · LangChain/RAG · Blockchain (hash-linked ledgers) · Docker
+**Skills:** Python, discord.py, PostgreSQL, Discord Bot API
 
----
+### [Ratioed](https://github.com/atman-onit/Ratioed): Facial proportion analyzer
+- FastAPI backend using MediaPipe FaceLandmarker to measure facial ratios and score them
+- Separate static frontend that communicates with the backend over HTTP
 
-### 🔥 Featured Projects
+**Skills:** Python, FastAPI, MediaPipe, HTML, CSS, JavaScript
 
--🔐**OmniGuard** — Agentic campus safety intelligence platform. Real-time perception (YOLO26 + pose + fire/smoke detection) feeds an agentic reasoning layer, with humans making the final call. Built for a GGSIPU hackathon with a 5-person team.
+## Contact
 
--📏 **Ratioed** — Face ratio analyzer against golden-ratio proportions, MediaPipe FaceLandmarker + FastAPI.
-
-
----
-
-### 🐍 Contribution Snake
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/atman-onit/atman-onit/output/github-contribution-grid-snake-dark.svg" />
-</p>
-
----
-
-<h3 align="center">💬 Let's Connect</h3>
-<p align="center">
-  <a href="https://www.linkedin.com/in/atman-bharadwaj/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-</p>
-
-<p align="center"><i>⭐ From perception pipelines to production dashboards — building things that actually ship.</i></p>
+[LinkedIn](https://www.linkedin.com/in/atman-bharadwaj/)
